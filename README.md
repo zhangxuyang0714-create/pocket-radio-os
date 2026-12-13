@@ -8,7 +8,13 @@ All-in-one ESP-IDF C++ firmware for **M5Stack Cardputer-ADV** (`ESP32-S3FN8`, **
 
 ---
 
-## Demo Photos & Screenshots / 演示图片与界面预览
+## Demo Photos & Screenshots / 演示照片与界面预览
+
+### Real Hardware Photos / 实机运行实拍（M5Stack Cardputer-ADV）
+
+| Home Menu / 首页菜单 | Internet Radio 101.7 / 网络电台与倒计时 | 3-Track Synth / 声音合成混音 |
+| :---: | :---: | :---: |
+| ![Home Hardware](docs/photos/demo_home_menu.jpg) | ![Radio Hardware](docs/photos/demo_radio_101_7.jpg) | ![Synth Hardware](docs/photos/demo_synth_mixer.jpg) |
 
 ### 9-Screen UI Overview / 九宫格完整界面总览
 
@@ -32,7 +38,7 @@ All-in-one ESP-IDF C++ firmware for **M5Stack Cardputer-ADV** (`ESP32-S3FN8`, **
 | :---: | :---: |
 | ![Battery](sim/evidence/screenshots/03_battery_power.png) | ![Help](sim/evidence/screenshots/08_help_overlay.png) |
 
-> **Note**: Physical hardware verification (`app_sha=4646add817bf0968`, `rot=0` landscape, audio, IMU, SD, and all 9 key-state audit suites) has been verified on M5Stack Cardputer-ADV. The images above show the design UI grid, hardware keymap, and pixel-accurate framebuffer renders from the firmware font engine.
+> **Hardware Verified (`0.6.0-rc2` / `app_sha=4646add817bf0968`)**: Landscape `rot=0` display, ICY CJK song-title rendering (`陈雪凝 - 绿色`, `0` missing glyphs), live `剩余MM:SS` sleep countdown (`剩余29:55`), `48 KiB`/`32 KiB` streaming buffers, ES8311 audio output, SD storage, and all 9 key-state audit suites are verified on the physical M5Stack Cardputer-ADV shown above.
 
 ---
 
