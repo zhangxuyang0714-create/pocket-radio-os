@@ -1,0 +1,11 @@
+{"version":1,"sounds":[
+ {"id":1,"name_zh":"夜晚雨声","file":"01_rain.wav","icon":"rain","loop":true,"gain":0.95},
+ {"id":2,"name_zh":"柴火燃烧","file":"02_fire.wav","icon":"fire","loop":true,"gain":0.85},
+ {"id":3,"name_zh":"海浪","file":"03_ocean.wav","icon":"ocean","loop":true,"gain":0.95},
+ {"id":4,"name_zh":"夜间列车","file":"04_train.wav","icon":"train","loop":true,"gain":0.85},
+ {"id":5,"name_zh":"森林","file":"05_forest.wav","icon":"forest","loop":true,"gain":0.85},
+ {"id":6,"name_zh":"风扇","file":"06_fan.wav","icon":"fan","loop":true,"gain":0.85},
+ {"id":7,"name_zh":"白噪音","generator":"white_noise","gain":0.55},
+ {"id":8,"name_zh":"粉红噪音","generator":"pink_noise","gain":0.55},
+ {"id":9,"name_zh":"棕噪音","generator":"brown_noise","gain":0.55}
+]}

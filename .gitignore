@@ -1,0 +1,28 @@
+build/
+.pio/
+sdkconfig
+sdkconfig.old
+managed_components/
+references/*/
+backups/
+tools/.venv/
+tools/fontgen/cache/
+__pycache__/
+*.pyc
+sd_payload/pocketradio/ambient/*.wav
+tools/ambient_cache/
+tests/build/
+
+# Hardware flash dumps & live test captures (may contain Wi-Fi credentials / LAN logs)
+flash_backup_*.bin
+flash_backup_*.bin.sha256
+*.bin
+hw_verify_out/
+
+# Cloud handoff archive artifacts
+*.patch
+SHA256SUMS.txt
+git_log.txt
+sim/evidence/*.ppm
+sim/evidence/*.wav
+

@@ -1,0 +1,3 @@
+Running RC2 continuous multi-threaded lifecycle stress test (60 s)...
+  [PASS] test_p1_02_continuous_multithreaded_stress (cycles=7827 elapsed=60.003s zombies=0)
+STRESS TEST PASSED!

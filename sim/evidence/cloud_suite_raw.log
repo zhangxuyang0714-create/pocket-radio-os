@@ -1,0 +1,259 @@
+[BUILD_PASS] Compile Virtual Cardputer-ADV Host Harness (ASan+UBSan+LSan): rc=0 time=18.36s
+=== Pocket Radio OS Virtual Cardputer-ADV Test Suite ===
+[HOST_TEST_PASS] PASS: Screen-off digit key routes to WakeOnly (SPEC_V2 4.2)
+[HOST_TEST_PASS] PASS: Screen-off H key wakes & opens Help (SPEC_V2 4.2)
+[HOST_TEST_PASS] PASS: H key opens Help overlay
+[HOST_TEST_PASS] PASS: Space routes to PlayPause
+[HOST_TEST_PASS] PASS: Digit 2 routes to Digit(2)
+[HOST_TEST_PASS] PASS: '-' routes to VolDown
+[HOST_TEST_PASS] PASS: '=' routes to VolUp
+[HOST_TEST_PASS] PASS: Render 01_home.ppm
+[HOST_TEST_PASS] PASS: Render 02_ambient_playing.ppm
+[HOST_TEST_PASS] PASS: Render 03_battery_power.ppm
+[HOST_TEST_PASS] PASS: Render 04_recorder_active.ppm
+[HOST_TEST_PASS] PASS: Render 05_radio_tuner.ppm
+[HOST_TEST_PASS] PASS: Render 06_radio_list.ppm
+[HOST_TEST_PASS] PASS: Render 07_synth_mixer.ppm
+[HOST_TEST_PASS] PASS: Render 08_help_overlay.ppm
+[HOST_TEST_PASS] PASS: Recorder PcmRingBuffer init (16 KiB)
+[HOST_TEST_PASS] PASS: Recorder begin REC_000001.tmp
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder write block
+[HOST_TEST_PASS] PASS: Recorder finalize .tmp -> REC_000001.wav
+[HOST_TEST_PASS] PASS: Final REC_000001.wav exists on virtual SD
+[HOST_TEST_PASS] PASS: WavSource verifies recorded WAV header & exact 32000 frames (2.00s)
+[HOST_TEST_PASS] PASS: Begin REC_000002.tmp for power-loss simulation
+[HOST_TEST_PASS] PASS: Boot .tmp power-loss recovery repairs header & renames REC_000003.wav
+[HOST_TEST_PASS] PASS: list_recordings returns 2 valid WAV files
+[HOST_TEST_PASS] PASS: delete_recording removes REC_000003.wav safely
+[HOST_TEST_PASS] PASS: StationStore loads built-in stations without SD
+[HOST_TEST_PASS] PASS: StationStore has >=6 cloud-verified public MP3 stations enabled
+[HOST_TEST_PASS] PASS: Default slot 1 maps to station 8 (樱花爵士)
+[HOST_TEST_PASS] PASS: Toggle favorite on station 8
+[HOST_TEST_PASS] PASS: Assign slot 7 -> station 12 atomically
+[HOST_TEST_PASS] PASS: Reload favorites.json cleanly
+[HOST_TEST_PASS] PASS: Persisted favorite & slot 7 match after reload
+[HOST_TEST_PASS] PASS: Accept audio/mpeg
+[HOST_TEST_PASS] PASS: Accept audio/mpeg with params
+[HOST_TEST_PASS] PASS: Reject audio/aacp
+[HOST_TEST_PASS] PASS: Reject text/html
+[HOST_TEST_PASS] PASS: IcyStripper strips metadata cleanly & extracts StreamTitle
+[HOST_TEST_PASS] PASS: PresetStore loads built-in presets 1 & 2
+[HOST_TEST_PASS] PASS: Built-in presets 雨夜小屋 (1) and 深夜列车 (2) present
+[HOST_TEST_PASS] PASS: SynthEngine opens Preset 1
+[HOST_TEST_PASS] PASS: Export synth_preset1.wav (3s @ 16kHz)
+[HOST_TEST_PASS] PASS: SynthEngine opens Preset 2
+[HOST_TEST_PASS] PASS: Export synth_preset2.wav (3s @ 16kHz)
+[HOST_TEST_PASS] PASS: Synth 3-track 100% output bounded by soft limiter (no overflow)
+[HOST_TEST_PASS] PASS: Export synth_gain_ramp.wav (live gain slew)
+[HOST_TEST_PASS] PASS: soft_limit() linear in passband and asymptotic in overload
+[HOST_TEST_PASS] PASS: save_custom_preset creates new ID 3 without overwriting defaults 1..2
+[HOST_TEST_PASS] PASS: Reloaded presets.json preserves defaults 1..2 and custom ID 3
+[HOST_TEST_PASS] Component sequential switch smoke: 60 iterations in 1.31 ms (memory/race checks enforced by ASan/LSan/TSan)
+[HOST_TEST_PASS] PASS: Component 60x sequential switch smoke test (host)
+=== SUMMARY: PASS=49 FAIL=0 ===
+
+[HOST_TEST_PASS] Virtual Cardputer-ADV Host UI/Component Harness (ASan+UBSan+LSan): rc=0 time=0.05s (0 ASan/UBSan/LSan errors)
+[BUILD_PASS] Compile RC1 Lifecycle Suite (ASan+UBSan+LSan): rc=0 time=17.64s
+[BUILD_PASS] Compile RC1 Lifecycle Suite (ThreadSanitizer): rc=0 time=5.18s
+[MOCK_TEST_PASS] Start Local HTTP MP3 Mock Server: RADIO_MOCK_READY port=18765 mp3_bytes=64828
+=== RC1 LIFECYCLE ASAN+UBSAN+LSAN ===
+Running RC1/RC2 multi-threaded lifecycle & fault-injection regression tests...
+  [PASS] test_p0_01_radio_blocked_stop_and_zombie_guard
+  [PASS] test_p0_01_rapid_station_switch_and_generation_isolation
+  [PASS] test_p0_02_recorder_slow_sd_timeout_preserves_tmp_and_recovers
+  [PASS] test_rc2_storage_guard_blocks_on_rec_zombie
+  [PASS] test_p1_01_reconnect_policy_prevents_infinite_short_drops
+  [PASS] test_p1_02_real_worker_reconnect_against_drop_once (conns=2 reconnects=1 decoded_frames=67)
+  [PASS] test_p1_02_continuous_multithreaded_stress (cycles=391 elapsed=3.003s zombies=0)
+ALL RC1/RC2 LIFECYCLE REGRESSION TESTS PASSED!
+
+[HOST_TEST_PASS] RC1 P0-01/P0-02/P1-01/Stress + Real C++ /drop_once Reconnect (ASan+UBSan+LSan): rc=0 time=3.35s
+=== RC1 LIFECYCLE TSAN ===
+Running RC1/RC2 multi-threaded lifecycle & fault-injection regression tests...
+  [PASS] test_p0_01_radio_blocked_stop_and_zombie_guard
+  [PASS] test_p0_01_rapid_station_switch_and_generation_isolation
+  [PASS] test_p0_02_recorder_slow_sd_timeout_preserves_tmp_and_recovers
+  [PASS] test_rc2_storage_guard_blocks_on_rec_zombie
+  [PASS] test_p1_01_reconnect_policy_prevents_infinite_short_drops
+  [PASS] test_p1_02_continuous_multithreaded_stress (cycles=363 elapsed=3.002s zombies=0)
+ALL RC1/RC2 LIFECYCLE REGRESSION TESTS PASSED!
+
+[HOST_TEST_PASS] RC1 P0-01/P0-02/P1-01/Stress Data-Race Check (ThreadSanitizer): rc=0 time=3.29s
+[MOCK_TEST_PASS] Radio Mock /normal MP3 decode: ctype=audio/mpeg DECODE_OK rate=44100 kbps=128 frames=78 samples=89856 skips=0 icy_title=-
+[MOCK_TEST_PASS] Radio Mock /icy metadata strip & MP3 decode: DECODE_OK rate=44100 kbps=128 frames=78 samples=89856 skips=0 icy_title=Night Jazz - Test Track
+[MOCK_TEST_PASS] Radio Mock /truncated stream handling: DECODE_OK rate=44100 kbps=128 frames=7 samples=8064 skips=0 icy_title=-
+[MOCK_TEST_PASS] Radio Mock /corrupt garbage resync (no crash): DECODE_OK rate=44100 kbps=128 frames=55 samples=63360 skips=4 icy_title=-
+[MOCK_TEST_PASS] Radio Mock /slow_timeout client timeout: Read timed out cleanly at 1.0s
+[MOCK_TEST_PASS] Radio Mock /bad_type audio/aacp detection: Content-Type=audio/aacp
+[MOCK_TEST_PASS] Radio Mock /err404 & /err500 HTTP error handling: codes=[404, 500]
+[HOST_TEST_PASS] Real Public Stream (SomaFM Groove Salad) Live Fetch & minimp3 Decode: fetched=49152B DECODE_OK rate=44100 kbps=128 frames=115 samples=132480 skips=3 icy_title=-
+=== Stage 2 Ambient Host Unit Tests (ASan+UBSan+LSan) ===
+NOT_VERIFIED: 0 real ambient WAV files present in sd_payload/pocketradio/ambient (synthetic WAV decode tested separately; real ambient WAV assets pending)
+Noise white: mean=-0.01 rms=7167.98 min=-13112 max=13101
+Noise pink : mean=-0.48 rms=5111.84 min=-19593 max=19277
+Noise brown: mean=-0.01 rms=3455.96 min=-14244 max=14215
+ALL STAGE 2 HOST UNIT TESTS PASSED!
+
+[HOST_TEST_PASS] Stage 2 Ambient Host Unit Tests (ASan+UBSan+LSan): rc=0 time=0.14s
+=== Stage 3 Recorder Host Unit Tests (ASan+UBSan+LSan) ===
+Recovery report: scanned=4 recovered=2 skipped=2 failed=0
+ALL STAGE 3 HOST UNIT TESTS PASSED!
+
+[HOST_TEST_PASS] Stage 3 Recorder Host Unit Tests (ASan+UBSan+LSan): rc=0 time=0.03s
+=== Stage 1-3 Audit Regression Host Tests (ASan+UBSan+LSan) ===
+Running Stage 1-3 audit regression host tests...
+  [PASS] test_ambient_continuous_and_rapid_switching
+  [PASS] test_ambient_list_cancel_and_reenter
+  [PASS] test_ambient_failure_and_pause_resume
+  [PASS] test_ambient_non_interference_with_stage3_recorder
+  [PASS] test_battery_classification_and_usb_separation
+  [PASS] test_battery_screen_refresh_never_wakes_screen
+ALL AUDIT REGRESSION HOST TESTS PASSED!
+
+[HOST_TEST_PASS] Stage 1-3 Audit Regression Host Tests (ASan+UBSan+LSan): rc=0 time=0.01s
+[HOST_TEST_PASS] WAV Acoustic Verification (radio_decoded_mock_icy.wav): {"file": "radio_decoded_mock_icy.wav", "sample_rate": 44100, "channels": 1, "frames": 89856, "duration_sec": 2.038, "peak_int16": 1315, "rms_dbfs": -33.62, "dc_offset": 0.32, "hard_clip_runs": 0, "dominant_hz": 659.5}
+[HOST_TEST_PASS] WAV Acoustic Verification (radio_decoded_mock_normal.wav): {"file": "radio_decoded_mock_normal.wav", "sample_rate": 44100, "channels": 1, "frames": 89856, "duration_sec": 2.038, "peak_int16": 1315, "rms_dbfs": -33.62, "dc_offset": 0.32, "hard_clip_runs": 0, "dominant_hz": 659.5}
+[HOST_TEST_PASS] WAV Acoustic Verification (radio_decoded_real_public.wav): {"file": "radio_decoded_real_public.wav", "sample_rate": 44100, "channels": 1, "frames": 132480, "duration_sec": 3.004, "peak_int16": 22460, "rms_dbfs": -17.0, "dc_offset": 5.58, "hard_clip_runs": 0, "dominant_hz": 59.2}
+[HOST_TEST_PASS] WAV Acoustic Verification (synth_gain_ramp.wav): {"file": "synth_gain_ramp.wav", "sample_rate": 16000, "channels": 1, "frames": 32000, "duration_sec": 2.0, "peak_int16": 26604, "rms_dbfs": -14.33, "dc_offset": 26.13, "hard_clip_runs": 0, "dominant_hz": 14.6}
+[HOST_TEST_PASS] WAV Acoustic Verification (synth_preset1.wav): {"file": "synth_preset1.wav", "sample_rate": 16000, "channels": 1, "frames": 48000, "duration_sec": 3.0, "peak_int16": 9444, "rms_dbfs": -21.51, "dc_offset": 7.72, "hard_clip_runs": 0, "dominant_hz": 9.8}
+[HOST_TEST_PASS] WAV Acoustic Verification (synth_preset2.wav): {"file": "synth_preset2.wav", "sample_rate": 16000, "channels": 1, "frames": 48000, "duration_sec": 3.0, "peak_int16": 6945, "rms_dbfs": -25.03, "dc_offset": -2.24, "hard_clip_runs": 0, "dominant_hz": 15.6}
+=== Local HW Verifier Unit Tests ===
+test_ambient_id_mismatch_fails (test_local_hw_verify.LocalHwVerifyTests.test_ambient_id_mismatch_fails) ... ok
+test_happy_path_full_including_live_radio (test_local_hw_verify.LocalHwVerifyTests.test_happy_path_full_including_live_radio) ... ok
+test_low_heap_fails (test_local_hw_verify.LocalHwVerifyTests.test_low_heap_fails) ... ok
+test_preexisting_recording_not_counted_as_new_recording (test_local_hw_verify.LocalHwVerifyTests.test_preexisting_recording_not_counted_as_new_recording) ... ok
+test_rejects_ok_zero_on_rec_synth_radio (test_local_hw_verify.LocalHwVerifyTests.test_rejects_ok_zero_on_rec_synth_radio) ... ok
+test_synth_gain_not_applied_and_radio_error_fail (test_local_hw_verify.LocalHwVerifyTests.test_synth_gain_not_applied_and_radio_error_fail) ... ok
+test_timeout_unresponsive_serial_fails (test_local_hw_verify.LocalHwVerifyTests.test_timeout_unresponsive_serial_fails) ... ok
+test_wrong_firmware_version_and_missing_fields_fail (test_local_hw_verify.LocalHwVerifyTests.test_wrong_firmware_version_and_missing_fields_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
+
+[HOST_TEST_PASS] Local HW Verifier Protocol & Criteria Unit Tests (Mock Serial): rc=0 time=0.05s

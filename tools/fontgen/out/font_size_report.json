@@ -1,0 +1,55 @@
+{
+  "font_file": "tools/fontgen/cache/NotoSansSC-Regular.otf",
+  "font_sha256": "b85c5165db4c11270df91dafd76179ff442d3bb236f4a1425ed1a468e1ef6f93",
+  "format": "2bpp_anti_aliased",
+  "sources": {
+    "i18n": [
+      "assets/i18n/zh_CN.json"
+    ],
+    "sd_payload": [
+      "sd_payload/pocketradio/ambient/library.json",
+      "sd_payload/pocketradio/config/settings.json",
+      "sd_payload/pocketradio/radio/favorites.json",
+      "sd_payload/pocketradio/radio/stations.json",
+      "sd_payload/pocketradio/synth/presets.json"
+    ]
+  },
+  "counts": {
+    "ui_unique_chars": 414,
+    "sd_unique_chars": 81,
+    "ascii_chars": 95,
+    "punct_and_symbols": 28,
+    "gb2312_level1": 3755,
+    "extended_cjk_s12_s16": 9645
+  },
+  "sizes": {
+    "12": {
+      "glyph_count": 9745,
+      "index_bytes": 116940,
+      "bitmap_bytes": 363499,
+      "total_bytes": 480455,
+      "line_height": 16
+    },
+    "16": {
+      "glyph_count": 9745,
+      "index_bytes": 116940,
+      "bitmap_bytes": 619251,
+      "total_bytes": 736207,
+      "line_height": 20
+    },
+    "20": {
+      "glyph_count": 504,
+      "index_bytes": 6048,
+      "bitmap_bytes": 43320,
+      "total_bytes": 49384,
+      "line_height": 25
+    }
+  },
+  "total_flash_bytes": 1266046,
+  "previews": [
+    "tools/fontgen/out/preview_home.png",
+    "tools/fontgen/out/preview_settings.png",
+    "tools/fontgen/out/preview_help.png"
+  ],
+  "validation_passed": true
+}

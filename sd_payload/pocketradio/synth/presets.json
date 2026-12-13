@@ -1,0 +1,4 @@
+{"version":1,"presets":[
+ {"id":1,"name_zh":"雨夜小屋","seed":2201,"layers":[{"source_id":1,"gain":0.65},{"generator":"brown_noise","gain":0.20}],"master_gain":0.85,"limiter":true},
+ {"id":2,"name_zh":"深夜列车","seed":2202,"layers":[{"source_id":4,"gain":0.45},{"generator":"pink_noise","gain":0.12}],"master_gain":0.85,"limiter":true}
+]}

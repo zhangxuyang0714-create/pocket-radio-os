@@ -1,0 +1,246 @@
+{
+  "timestamp_utc": "2026-12-09T12:31:49Z",
+  "cjson_dir": "<IDF_PATH>/components/json/cJSON",
+  "sanitizers": [
+    "AddressSanitizer",
+    "UndefinedBehaviorSanitizer",
+    "LeakSanitizer",
+    "ThreadSanitizer"
+  ],
+  "tests": [
+    {
+      "name": "Compile Virtual Cardputer-ADV Host Harness (ASan+UBSan+LSan)",
+      "level": "BUILD_PASS",
+      "passed": true,
+      "detail": "rc=0 time=18.36s"
+    },
+    {
+      "name": "Virtual Cardputer-ADV Host UI/Component Harness (ASan+UBSan+LSan)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "rc=0 time=0.05s (0 ASan/UBSan/LSan errors)"
+    },
+    {
+      "name": "Compile RC1 Lifecycle Suite (ASan+UBSan+LSan)",
+      "level": "BUILD_PASS",
+      "passed": true,
+      "detail": "rc=0 time=17.64s"
+    },
+    {
+      "name": "Compile RC1 Lifecycle Suite (ThreadSanitizer)",
+      "level": "BUILD_PASS",
+      "passed": true,
+      "detail": "rc=0 time=5.18s"
+    },
+    {
+      "name": "Start Local HTTP MP3 Mock Server",
+      "level": "MOCK_TEST_PASS",
+      "passed": true,
+      "detail": "RADIO_MOCK_READY port=18765 mp3_bytes=64828"
+    },
+    {
+      "name": "RC1 P0-01/P0-02/P1-01/Stress + Real C++ /drop_once Reconnect (ASan+UBSan+LSan)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "rc=0 time=3.35s"
+    },
+    {
+      "name": "RC1 P0-01/P0-02/P1-01/Stress Data-Race Check (ThreadSanitizer)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "rc=0 time=3.29s"
+    },
+    {
+      "name": "Radio Mock /normal MP3 decode",
+      "level": "MOCK_TEST_PASS",
+      "passed": true,
+      "detail": "ctype=audio/mpeg DECODE_OK rate=44100 kbps=128 frames=78 samples=89856 skips=0 icy_title=-"
+    },
+    {
+      "name": "Radio Mock /icy metadata strip & MP3 decode",
+      "level": "MOCK_TEST_PASS",
+      "passed": true,
+      "detail": "DECODE_OK rate=44100 kbps=128 frames=78 samples=89856 skips=0 icy_title=Night Jazz - Test Track"
+    },
+    {
+      "name": "Radio Mock /truncated stream handling",
+      "level": "MOCK_TEST_PASS",
+      "passed": true,
+      "detail": "DECODE_OK rate=44100 kbps=128 frames=7 samples=8064 skips=0 icy_title=-"
+    },
+    {
+      "name": "Radio Mock /corrupt garbage resync (no crash)",
+      "level": "MOCK_TEST_PASS",
+      "passed": true,
+      "detail": "DECODE_OK rate=44100 kbps=128 frames=55 samples=63360 skips=4 icy_title=-"
+    },
+    {
+      "name": "Radio Mock /slow_timeout client timeout",
+      "level": "MOCK_TEST_PASS",
+      "passed": true,
+      "detail": "Read timed out cleanly at 1.0s"
+    },
+    {
+      "name": "Radio Mock /bad_type audio/aacp detection",
+      "level": "MOCK_TEST_PASS",
+      "passed": true,
+      "detail": "Content-Type=audio/aacp"
+    },
+    {
+      "name": "Radio Mock /err404 & /err500 HTTP error handling",
+      "level": "MOCK_TEST_PASS",
+      "passed": true,
+      "detail": "codes=[404, 500]"
+    },
+    {
+      "name": "Real Public Stream (SomaFM Groove Salad) Live Fetch & minimp3 Decode",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "fetched=49152B DECODE_OK rate=44100 kbps=128 frames=115 samples=132480 skips=3 icy_title=-"
+    },
+    {
+      "name": "Stage 2 Ambient Host Unit Tests (ASan+UBSan+LSan)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "rc=0 time=0.14s"
+    },
+    {
+      "name": "Stage 3 Recorder Host Unit Tests (ASan+UBSan+LSan)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "rc=0 time=0.03s"
+    },
+    {
+      "name": "Stage 1-3 Audit Regression Host Tests (ASan+UBSan+LSan)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "rc=0 time=0.01s"
+    },
+    {
+      "name": "WAV Acoustic Verification (radio_decoded_mock_icy.wav)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "{\"file\": \"radio_decoded_mock_icy.wav\", \"sample_rate\": 44100, \"channels\": 1, \"frames\": 89856, \"duration_sec\": 2.038, \"peak_int16\": 1315, \"rms_dbfs\": -33.62, \"dc_offset\": 0.32, \"hard_clip_runs\": 0, \"dominant_hz\": 659.5}"
+    },
+    {
+      "name": "WAV Acoustic Verification (radio_decoded_mock_normal.wav)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "{\"file\": \"radio_decoded_mock_normal.wav\", \"sample_rate\": 44100, \"channels\": 1, \"frames\": 89856, \"duration_sec\": 2.038, \"peak_int16\": 1315, \"rms_dbfs\": -33.62, \"dc_offset\": 0.32, \"hard_clip_runs\": 0, \"dominant_hz\": 659.5}"
+    },
+    {
+      "name": "WAV Acoustic Verification (radio_decoded_real_public.wav)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "{\"file\": \"radio_decoded_real_public.wav\", \"sample_rate\": 44100, \"channels\": 1, \"frames\": 132480, \"duration_sec\": 3.004, \"peak_int16\": 22460, \"rms_dbfs\": -17.0, \"dc_offset\": 5.58, \"hard_clip_runs\": 0, \"dominant_hz\": 59.2}"
+    },
+    {
+      "name": "WAV Acoustic Verification (synth_gain_ramp.wav)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "{\"file\": \"synth_gain_ramp.wav\", \"sample_rate\": 16000, \"channels\": 1, \"frames\": 32000, \"duration_sec\": 2.0, \"peak_int16\": 26604, \"rms_dbfs\": -14.33, \"dc_offset\": 26.13, \"hard_clip_runs\": 0, \"dominant_hz\": 14.6}"
+    },
+    {
+      "name": "WAV Acoustic Verification (synth_preset1.wav)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "{\"file\": \"synth_preset1.wav\", \"sample_rate\": 16000, \"channels\": 1, \"frames\": 48000, \"duration_sec\": 3.0, \"peak_int16\": 9444, \"rms_dbfs\": -21.51, \"dc_offset\": 7.72, \"hard_clip_runs\": 0, \"dominant_hz\": 9.8}"
+    },
+    {
+      "name": "WAV Acoustic Verification (synth_preset2.wav)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "{\"file\": \"synth_preset2.wav\", \"sample_rate\": 16000, \"channels\": 1, \"frames\": 48000, \"duration_sec\": 3.0, \"peak_int16\": 6945, \"rms_dbfs\": -25.03, \"dc_offset\": -2.24, \"hard_clip_runs\": 0, \"dominant_hz\": 15.6}"
+    },
+    {
+      "name": "Local HW Verifier Protocol & Criteria Unit Tests (Mock Serial)",
+      "level": "HOST_TEST_PASS",
+      "passed": true,
+      "detail": "rc=0 time=0.05s"
+    }
+  ],
+  "screenshots": [
+    "sim/evidence/screenshots/01_home.png",
+    "sim/evidence/screenshots/02_ambient_playing.png",
+    "sim/evidence/screenshots/03_battery_power.png",
+    "sim/evidence/screenshots/04_recorder_active.png",
+    "sim/evidence/screenshots/05_radio_tuner.png",
+    "sim/evidence/screenshots/06_radio_list.png",
+    "sim/evidence/screenshots/07_synth_mixer.png",
+    "sim/evidence/screenshots/08_help_overlay.png"
+  ],
+  "wav_analysis": [
+    {
+      "file": "radio_decoded_mock_icy.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 89856,
+      "duration_sec": 2.038,
+      "peak_int16": 1315,
+      "rms_dbfs": -33.62,
+      "dc_offset": 0.32,
+      "hard_clip_runs": 0,
+      "dominant_hz": 659.5
+    },
+    {
+      "file": "radio_decoded_mock_normal.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 89856,
+      "duration_sec": 2.038,
+      "peak_int16": 1315,
+      "rms_dbfs": -33.62,
+      "dc_offset": 0.32,
+      "hard_clip_runs": 0,
+      "dominant_hz": 659.5
+    },
+    {
+      "file": "radio_decoded_real_public.wav",
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 132480,
+      "duration_sec": 3.004,
+      "peak_int16": 22460,
+      "rms_dbfs": -17.0,
+      "dc_offset": 5.58,
+      "hard_clip_runs": 0,
+      "dominant_hz": 59.2
+    },
+    {
+      "file": "synth_gain_ramp.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "frames": 32000,
+      "duration_sec": 2.0,
+      "peak_int16": 26604,
+      "rms_dbfs": -14.33,
+      "dc_offset": 26.13,
+      "hard_clip_runs": 0,
+      "dominant_hz": 14.6
+    },
+    {
+      "file": "synth_preset1.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "frames": 48000,
+      "duration_sec": 3.0,
+      "peak_int16": 9444,
+      "rms_dbfs": -21.51,
+      "dc_offset": 7.72,
+      "hard_clip_runs": 0,
+      "dominant_hz": 9.8
+    },
+    {
+      "file": "synth_preset2.wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "frames": 48000,
+      "duration_sec": 3.0,
+      "peak_int16": 6945,
+      "rms_dbfs": -25.03,
+      "dc_offset": -2.24,
+      "hard_clip_runs": 0,
+      "dominant_hz": 15.6
+    }
+  ]
+}

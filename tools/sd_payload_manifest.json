@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "root": "pocketradio",
+  "file_count": 12,
+  "files": [
+    {
+      "path": "ambient/01_rain.wav",
+      "size": 1246444,
+      "sha256": "ce04f399dccf228c47077241fb28e64897c1287be5814be335c24e6a61be6daa"
+    },
+    {
+      "path": "ambient/02_fire.wav",
+      "size": 766444,
+      "sha256": "2d9c531f2d4d9a35b0875d355854c71e308bba4e877ef43032e777aa09d58b29"
+    },
+    {
+      "path": "ambient/03_ocean.wav",
+      "size": 766444,
+      "sha256": "c0c61b2c5b39ef165e0937abc060e68ba8b0953882a784497248768e1d836f1c"
+    },
+    {
+      "path": "ambient/04_train.wav",
+      "size": 1120090,
+      "sha256": "8241e915776c49782e7d9a19467a9faffc59d32f729a9ec16aaf7a3be6064174"
+    },
+    {
+      "path": "ambient/05_forest.wav",
+      "size": 1920044,
+      "sha256": "1e51a4fd5364048d4f80f73e771c37c6827e8814f220fed3042dd645af744cac"
+    },
+    {
+      "path": "ambient/06_fan.wav",
+      "size": 1834220,
+      "sha256": "2d41f4f5441b1ba99baf46f516325cc1a2a0a642cae778d82d30f6965dca9bb4"
+    },
+    {
+      "path": "ambient/library.json",
+      "size": 799,
+      "sha256": "fb0c168e6f1f2de2b4b1a92ae0edcfec086b7584f147f84d3b5b309174a4a272"
+    },
+    {
+      "path": "config/settings.json",
+      "size": 265,
+      "sha256": "43a87e50f41ef41bc2581779e67d0e8c4d3c750ae6c5df6faf6a402facf5a5a7"
+    },
+    {
+      "path": "licenses/credits.txt",
+      "size": 5083,
+      "sha256": "321d53a664f369d77b8389f35e0ed2dbc01c8a7c6d4354f7619464b79f1f8eac"
+    },
+    {
+      "path": "radio/favorites.json",
+      "size": 53,
+      "sha256": "3a223242d73667e7c3e438f0d589c86311a270da88c9a15842f57fbc6239d406"
+    },
+    {
+      "path": "radio/stations.json",
+      "size": 808,
+      "sha256": "b88cf6cdc64bf0bc5d6df52bde6bb701d01002e58c27f70f7e73798d7ae23dde"
+    },
+    {
+      "path": "synth/presets.json",
+      "size": 348,
+      "sha256": "ec982d2e0d4f27ee2661b3eeb8b66fbe4d3b9d0420d1fa03b9bb3404d6542844"
+    }
+  ]
+}
