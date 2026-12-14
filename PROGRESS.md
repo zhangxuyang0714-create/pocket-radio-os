@@ -355,7 +355,7 @@
     - `partition-table.bin` (`0x8000`): `3,072 B` (`fabcbebf733457e9706b46544b2a1cb9672a8e1ce626f5dc7d7e6fb4738d5b0e`)
     - `pocket-radio-os.bin` (`0x10000`): `2,038,768 B` (`68%` app 分区空闲，`e667b7aab9e2a6cfc19540893625a0076b89e0b24f5d8583177644f6783d6520`)
     - DIRAM：`144,223 / 341,760 B`（`42.2%`，剩余 `197,537 B`）；IRAM：`16,384 / 16,384 B`（`100.0%`）。
-- **验证边界声明**：本阶段全部结果属于 `SOURCE_REVIEW` / `BUILD_PASS` / `HOST_TEST_PASS` / `EMULATOR_PASS` / `MOCK_TEST_PASS`，**实体硬件验收仍为 `HARDWARE_PENDING`**，请按 `LOCAL_AGENT_HANDOFF.md` 在实体 M5Stack Cardputer-ADV 上完成刷写与实测。
+- **验证边界声明**：该阶段结论为 `SOURCE_REVIEW` / `BUILD_PASS` / `HOST_TEST_PASS`；实体硬件验收已于 0.6.0-rc2 完成，见 README。
 - **状态**：`CLOUD DEVELOPMENT COMPLETE — INDEPENDENT REVIEW AND HARDWARE VALIDATION PENDING`
 
 ---

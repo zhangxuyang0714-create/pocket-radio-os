@@ -320,3 +320,9 @@ python3 tools/fetch_ambient_assets.py
 - [产品需求与设计规格 (`docs/SPEC_V2.md`)](docs/SPEC_V2.md)
 - [中文字库生成报告 (`docs/FONT_REPORT.md`)](docs/FONT_REPORT.md)
 - [已知问题与验收边界 (`KNOWN_ISSUES_AND_RISKS.md`)](KNOWN_ISSUES_AND_RISKS.md)
+
+---
+
+### 7. License / 许可证
+
+MIT License — see [LICENSE](LICENSE). Copyright (c) 2026 zhangxuyang0714-create.
