@@ -4,7 +4,7 @@
 
 ## 1. 未验证与真机待测项（`HARDWARE_PENDING`）
 
-1. **实体硬件尚未由云端直接测试**：云端沙箱无物理 USB 串口访问权限，所有云端测试结论均严格限定为 `HOST_TEST_PASS` / `MOCK_TEST_PASS` / `BUILD_PASS`。实体 M5Stack Cardputer-ADV 的外放、麦克风、ES8311/NS4150B、TCA8418 键盘、ST7789V2 LCD、Wi-Fi 射频与真实 microSD 卡 I/O 均待本地受控验收。
+1. **实体硬件已于 0.6.0-rc2 在 M5Stack Cardputer-ADV 实机验证**（见 README 的 Hardware Verified 一节）；云端沙箱无物理 USB 串口，云端结论仍限定为 `HOST_TEST_PASS` / `MOCK_TEST_PASS` / `BUILD_PASS`，后续版本需在实机复测后才更新验证结论。
 2. **真实环境音 WAV 素材未在云端仓库中验证**：仓库 `sd_payload/pocketradio/ambient/` 目录不包含大型第三方真实 `.wav` 环境音音频文件。`test_stage2_host.cpp` 仅对程序生成的合成 WAV 解码路径做了宿主验证，并在日志中明确标注 `NOT_VERIFIED: 0 real ambient WAV files present in sd_payload/pocketradio/ambient`。真实环境音素材播放需在实体机挂载含 `.wav` 素材的 SD 卡后进行听测验收。
 3. **无 PSRAM 下的 TLS + MP3 堆峰值风险**：ESP32-S3FN8 无 PSRAM，静态 `DIRAM` 剩余 `199,705 B`（`41.57%` 已用）。连接 HTTPS 加密电台（mbedTLS）叠加 MP3 解码时需在真机运行 `local_hw_verify.py --with-radio-live --radio-id 12` 实测 `heap_free` 与 `heap_largest` 下限。
 
